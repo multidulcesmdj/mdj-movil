@@ -1,10 +1,10 @@
 {
   "app": "MDJ Móvil",
-  "version": "1.6.0",
-  "versionCode": 10,
+  "version": "1.6.1",
+  "versionCode": 11,
   "android": "Android 7 (API 24) o posterior",
-  "sha256": "5ed73750aeb97233955b9f879030db191fc4f7824e4f4cb2d9518f439226dec0",
+  "sha256": "9cf502e3a22e0a08a214cf98bddafcaf05fb0b05cbe11d96e815cfd9c089e92f",
   "tamano": 86481,
   "servidorMinimo": "0.9.130",
-  "construidaUtc": "2026-11-17T23:56:45.0114812Z"
+  "construidaUtc": "2026-11-22T09:09:39.5989435Z"
 }
